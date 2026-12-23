@@ -2,4 +2,4 @@ package fixture
 
 func answer() int { return 2 }
 
-func answerLabel() string { return "one" }
+func answerLabel() string { return "two" }
